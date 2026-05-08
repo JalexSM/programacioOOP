@@ -2,6 +2,8 @@ package ejemplos;
 
 import java.util.Scanner;
 
+import ejemplos.Enums.Dia;
+
 public class Main {
 	static Scanner sc= new Scanner(System.in);
 	public static void main( String [] args) {
@@ -11,8 +13,8 @@ public class Main {
          while (opcion != 8) {
         	 System.out.println("\n===== MENÚ PRINCIPAL =====");
              System.out.println(" 1.TypeCasting");
-             System.out.println(" 2.  ");
-             System.out.println(" 3. ");
+             System.out.println(" 2.Atributos y Metodos ");
+             System.out.println(" 3.Enumeradores(Enum) ");
              System.out.println(" 4.	");
              System.out.println(" 5. ");
              System.out.println(" 6. ");
@@ -31,6 +33,7 @@ public class Main {
                     	 ejecutarEjemploAtributosMetodos();
                          break;
                      case 3:
+                    	 mostrarDia(Dia.VIERNES);
                     	 ;
                          break;
                      case 4:
@@ -69,7 +72,7 @@ public class Main {
 	
 	
 	
-	// typecasting 
+	
 	public static void ejecutarEjemploTypeCasting() {
 
         Typecasting obj = new Typecasting(15, 15.75);
@@ -77,17 +80,39 @@ public class Main {
     }
 	
 	
-	// Atributes and methods 
+	
 	
 	public static void ejecutarEjemploAtributosMetodos() {
 	    AtributosMetodos am = new AtributosMetodos();
 	    am.mostrarInfo();
 	}
+	
+	 public static void mostrarDia(Dia dia) {
 
-		
-		
-	}
+	        System.out.println("Hoy es: " + dia);
+
+	        switch (dia) {
+	            case LUNES:
+	                System.out.println("Inicio de semana");
+	                break;
+	            case VIERNES:
+	                System.out.println("Casi fin de semana");
+	                break;
+	            case SABADO:
+	            case DOMINGO:
+	                System.out.println("Es fin de semana");
+	                break;
+
+	            default:
+	                System.out.println("Día normal");
+	        }
+	    }
 	
 	
+	
+	
+	
 
 
+	    }
+		
