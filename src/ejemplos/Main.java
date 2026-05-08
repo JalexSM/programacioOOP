@@ -2,6 +2,8 @@ package ejemplos;
 
 import java.util.Scanner;
 
+import academico.Docente;
+import academico.Estudiante;
 import ejemplos.Enums.Dia;
 
 public class Main {
@@ -15,8 +17,8 @@ public class Main {
              System.out.println(" 1.TypeCasting");
              System.out.println(" 2.Atributos y Metodos ");
              System.out.println(" 3.Enumeradores(Enum) ");
-             System.out.println(" 4.	");
-             System.out.println(" 5. ");
+             System.out.println(" 4.Inicilizador	");
+             System.out.println(" 5.Herencia ");
              System.out.println(" 6. ");
              System.out.println(" 7.	");
              System.out.println(" 8. ");
@@ -37,10 +39,11 @@ public class Main {
                     	 ;
                          break;
                      case 4:
+                    	 ejemploini();
                      	;
                          break;
                      case 5:
-    
+                    	 ejemploherencia()
                      	;
                      break;
                      case 6:
@@ -108,9 +111,22 @@ public class Main {
 	        }
 	    }
 	
-	
-	
-	
+	 public static void ejemploini() {
+		 Inicializador obj = new Inicializador();
+
+	     obj.mostrarNombre();
+		 
+	 }
+		public static void ejemploherencia() {
+
+			Docente doc1 = new Docente("armenio", 44, "anatomia");
+			Estudiante est1 = new Estudiante("leyver", 18, 1243412);
+
+			doc1.mostrar();
+			est1.mostrar();
+
+		}
+
 	
 
 
